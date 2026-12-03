@@ -35,9 +35,9 @@
     "@vaadin/form-layout": "25.4.0-rc1",
     "@vaadin/grid": "25.4.0-rc1",
     "@vaadin/grid-pro": "25.4.0-rc1",
-    "@vaadin/hilla-frontend": "25.4.0-rc1",
-    "@vaadin/hilla-lit-form": "25.4.0-rc1",
-    "@vaadin/hilla-models": "25.4.0-rc1",
+    "@vaadin/hilla-frontend": "25.4.0-rc2",
+    "@vaadin/hilla-lit-form": "25.4.0-rc2",
+    "@vaadin/hilla-models": "25.4.0-rc2",
     "@vaadin/horizontal-layout": "25.4.0-rc1",
     "@vaadin/icon": "25.4.0-rc1",
     "@vaadin/icons": "25.4.0-rc1",
@@ -98,7 +98,7 @@
     "@rolldown/plugin-babel": "0.3.1",
     "@types/node": "26.6.6",
     "@typescript/native": "npm:typescript@7.0.2",
-    "@vaadin/hilla-generator-utils": "25.4.0-rc1",
+    "@vaadin/hilla-generator-utils": "25.4.0-rc2",
     "@vitejs/plugin-react": "6.3.0",
     "magic-string": "1.4.5",
     "rollup-plugin-brotli": "3.1.0",
@@ -231,9 +231,9 @@
       "@vaadin/form-layout": "25.4.0-rc1",
       "@vaadin/grid": "25.4.0-rc1",
       "@vaadin/grid-pro": "25.4.0-rc1",
-      "@vaadin/hilla-frontend": "25.4.0-rc1",
-      "@vaadin/hilla-lit-form": "25.4.0-rc1",
-      "@vaadin/hilla-models": "25.4.0-rc1",
+      "@vaadin/hilla-frontend": "25.4.0-rc2",
+      "@vaadin/hilla-lit-form": "25.4.0-rc2",
+      "@vaadin/hilla-models": "25.4.0-rc2",
       "@vaadin/horizontal-layout": "25.4.0-rc1",
       "@vaadin/icon": "25.4.0-rc1",
       "@vaadin/icons": "25.4.0-rc1",
@@ -293,7 +293,7 @@
       "@rolldown/plugin-babel": "0.3.1",
       "@types/node": "26.6.6",
       "@typescript/native": "npm:typescript@7.0.2",
-      "@vaadin/hilla-generator-utils": "25.4.0-rc1",
+      "@vaadin/hilla-generator-utils": "25.4.0-rc2",
       "@vitejs/plugin-react": "6.3.0",
       "magic-string": "1.4.5",
       "rollup-plugin-brotli": "3.1.0",
@@ -304,6 +304,6 @@
       "vite": "8.3.8",
       "vite-plugin-checker": "1.1.0"
     },
-    "hash": "2b8eb0bdfc174998bee1e60a9024b5ccc6f6b96ae865a96d285ea81fb8bcaec5"
+    "hash": "3f27951a357b8c8fd9b996dd8368d2a6ac7e4db879de9f78e215b0872fbc32f6"
   }
 }
