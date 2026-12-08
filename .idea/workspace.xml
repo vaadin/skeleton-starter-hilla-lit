@@ -16,6 +16,65 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000000033664" />
+      <entry key="MS500" value="1.0080587536956482" />
+      <entry key="S2" value="1.362190432041272" />
+      <entry key="S5" value="1.9477014841521223" />
+      <entry key="S10" value="2.3604744012413335" />
+      <entry key="S30" value="2.754193787845125" />
+      <entry key="S60" value="2.872433782199008" />
+      <entry key="M2" value="2.9350018359515957" />
+      <entry key="M5" value="2.9737025603804415" />
+      <entry key="M10" value="2.986801026873586" />
+      <entry key="M15" value="2.991189475475237" />
+      <entry key="M30" value="2.995589122719773" />
+      <entry key="H1" value="2.997793155639762" />
+      <entry key="H2" value="2.9988962261438257" />
+      <entry key="H4" value="2.999448025122126" />
+      <entry key="D1" value="2.99990799196916" />
+      <entry key="W1" value="2.9999868556963474" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.46009382533997145" />
+      <entry key="MS500" value="0.8639287192962049" />
+      <entry key="S2" value="1.3196835264414704" />
+      <entry key="S5" value="1.9267639132010015" />
+      <entry key="S10" value="2.34850039630681" />
+      <entry key="S30" value="2.749705218275117" />
+      <entry key="S60" value="2.8701134800052843" />
+      <entry key="M2" value="2.9338214631956054" />
+      <entry key="M5" value="2.973225393808783" />
+      <entry key="M10" value="2.986561593285872" />
+      <entry key="M15" value="2.9910296630727977" />
+      <entry key="M30" value="2.9955091212482725" />
+      <entry key="H1" value="2.9977531310366388" />
+      <entry key="H2" value="2.9988762078691846" />
+      <entry key="H4" value="2.9994380144907553" />
+      <entry key="D1" value="2.999906323323025" />
+      <entry key="W1" value="2.999986617313244" />
+    </decayedShown>
+  </component>
   <component name="PackageJsonUpdateNotifier">
     <dismissed value="$PROJECT_DIR$/package.json" />
   </component>
@@ -28,14 +87,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;v25.0&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/WorkFolder/skeleton-starter-hilla-lit&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "v25.5",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/WorkFolder/skeleton-starter-hilla-lit"
   }
-}</component>
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
